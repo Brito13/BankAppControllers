@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BankAppControllers")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ad4bc8d75e232932834e64eaafe2284ddc2e3ec3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+54eca90a54288866a86f66b141ed6bfbd152a41d")]
 [assembly: System.Reflection.AssemblyProductAttribute("BankAppControllers")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BankAppControllers")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
